@@ -1,5 +1,6 @@
-{
-  id: @admin_dashboard.id,
-  created_at: @admin_dashboard.created_at,
-  updated_at: @admin_dashboard.updated_at
-}
+Book.all.map do |b|
+  {
+    id: b.id,
+    name: b.name,
+  }
+end

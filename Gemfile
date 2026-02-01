@@ -56,6 +56,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 
   gem "packwerk"
+  gem "packwerk_jb"
   gem "packwerk_slim_template"
   gem "benchmark"
 end

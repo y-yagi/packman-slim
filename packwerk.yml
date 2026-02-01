@@ -3,7 +3,7 @@
 
 # List of patterns for folder paths to include
 include:
-- "**/*.{rb,rake,erb,slim}"
+- "**/*.{rb,rake,erb,slim,jb}"
 
 # List of patterns for folder paths to exclude
 # exclude:
