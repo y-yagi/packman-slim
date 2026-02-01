@@ -2,8 +2,8 @@
 # https://github.com/Shopify/packwerk/blob/main/USAGE.md#configuring-packwerk
 
 # List of patterns for folder paths to include
-# include:
-# - "**/*.{rb,rake,erb}"
+include:
+- "**/*.{rb,rake,erb,slim}"
 
 # List of patterns for folder paths to exclude
 # exclude:
